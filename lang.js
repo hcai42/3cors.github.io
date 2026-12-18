@@ -19,9 +19,9 @@
     'change.title': { en: 'Partners change. Your business keeps running.', de: 'Partner wechseln. Ihr Geschäft läuft weiter.' },
     'change.desc': { en: 'An AI provider goes down, a supplier discontinues a product, a service partner ends the contract. Your processes, rules and experience belong to you, not to the partner. You replace the partner; your team\'s know-how stays. Switching AI providers is a configuration change.', de: 'Ein KI-Anbieter fällt aus, ein Lieferant stellt ein Produkt ein, ein Dienstleister kündigt den Vertrag. Ihre Abläufe, Regeln und Erfahrungswerte gehören Ihnen, nicht dem Partner. Sie tauschen den Partner aus, das Wissen Ihres Fachbereichs bleibt. Den KI-Anbieter wechseln Sie per Konfiguration.' },
     'change.tags': { en: '<span class="usp-tag usp-free">No lock-in</span> <span class="usp-tag usp-data">Your data stays yours</span>', de: '<span class="usp-tag usp-free">Kein Lock-in</span> <span class="usp-tag usp-data">Ihre Daten bleiben Ihre</span>' },
-    'teaser.text': { en: 'In conversation and projects with: a tour operator, an insurance IT service provider, a plant engineering company, an online education entrepreneur.', de: 'Im Gespräch und in Projekten mit: einem Reiseveranstalter, einem IT-Dienstleister für Versicherungen, einem Anlagenbauer, einer Online-Bildungsunternehmerin.' },
+    'teaser.text': { en: 'In conversation with: a tour operator, an insurance IT service provider, a plant engineering company, an online education entrepreneur.', de: 'Im Gespräch mit: einem Reiseveranstalter, einem IT-Dienstleister für Versicherungen, einem Anlagenbauer, einer Online-Bildungsunternehmerin.' },
     'need.title': { en: 'From need to application', de: 'Vom Bedarf zur Anwendung' },
-    'need.sub': { en: 'The framework that lets business teams evolve their own software instead of waiting for vendors or release cycles.', de: 'Das Framework, mit dem Fachbereiche ihre Software selbst weiterentwickeln, statt auf Dienstleister oder Release-Zyklen zu warten.' },
+    'need.sub': { en: 'The platform that lets business teams evolve their own software instead of waiting for vendors or release cycles.', de: 'Die Plattform, mit der Fachbereiche ihre Software selbst weiterentwickeln, statt auf Dienstleister oder Release-Zyklen zu warten.' },
     'need.1.title': { en: 'The business describes', de: 'Der Fachbereich beschreibt' },
     'need.1.desc': { en: 'In a guided interview, in its own language. Industry packs bring vocabulary and starter models.', de: 'Im geführten Interview, in seiner Sprache. Branchenpakete bringen Fachbegriffe und Startmodelle mit.' },
     'need.2.title': { en: '3cors builds', de: '3cors baut' },
@@ -39,10 +39,10 @@
     'nav.contact': { en: 'Contact', de: 'Kontakt' },
 
     // Hero
-    'hero.badge': { en: 'Built on Open Source \u00b7 Self-Hosted \u00b7 GDPR-Ready', de: 'Basiert auf Open Source \u00b7 Self-Hosted \u00b7 DSGVO-konform' },
+    'hero.badge': { en: 'Built on Open Source \u00b7 Self-Hosted \u00b7 Designed for GDPR compliance', de: 'Basiert auf Open Source \u00b7 Self-Hosted \u00b7 Für DSGVO-Betrieb ausgelegt' },
     'hero.title': { en: 'You Own It.', de: 'Du bestimmst.' },
-    'hero.sub': { en: 'The framework that lets business teams evolve their own software.<br>With AI, in-house, without lock-in.', de: 'Das Framework, mit dem Fachbereiche ihre Software selbst weiterentwickeln.<br>Mit KI, im eigenen Haus, ohne Lock-in.' },
-    'hero.cta1': { en: 'Explore the Framework', de: 'Framework entdecken' },
+    'hero.sub': { en: 'The platform that lets business teams evolve their own software.<br>With AI, in-house, without lock-in.', de: 'Die Plattform, mit der Fachbereiche ihre Software selbst weiterentwickeln.<br>Mit KI, im eigenen Haus, ohne Lock-in.' },
+    'hero.cta1': { en: 'Explore the Platform', de: 'Plattform entdecken' },
     'hero.cta2': { en: 'Get in Touch', de: 'Kontakt aufnehmen' },
 
     // Explainer
@@ -86,8 +86,8 @@
     },
     'platform.architecture': { en: 'Architecture', de: 'Architektur' },
     'platform.architecture.desc': {
-      en: 'Microservice-based. Each service is independently deployable. Schema-validated inputs and outputs. Event-sourced state. ACID guarantees.',
-      de: 'Microservice-basiert. Jeder Service ist unabhängig deploybar. Schema-validierte Ein- und Ausgaben. Event-Sourced State. ACID-Garantien.'
+      en: 'Microservice-based. Each service is independently deployable. Schema-validated inputs and outputs. Event-sourced state. ACID transactions.',
+      de: 'Microservice-basiert. Jeder Service ist unabhängig deploybar. Schema-validierte Ein- und Ausgaben. Event-Sourced State. ACID-Transaktionen.'
     },
     'platform.deployment': { en: 'Deployment', de: 'Deployment' },
     'platform.deployment.desc': {
@@ -96,8 +96,8 @@
     },
     'platform.auth': { en: 'Auth & Security', de: 'Auth & Sicherheit' },
     'platform.auth.desc': {
-      en: 'Keycloak OIDC, SSO Portal, Row-Level Security on all tables. JWT tokens, httpOnly cookies. 100% audit coverage for admin actions.',
-      de: 'Keycloak OIDC, SSO-Portal, Row-Level Security auf allen Tabellen. JWT-Tokens, httpOnly-Cookies. 100% Audit-Abdeckung für Admin-Aktionen.'
+      en: 'Keycloak OIDC, SSO Portal, Row-Level Security on all tables. JWT tokens, httpOnly cookies. Audit log for admin actions.',
+      de: 'Keycloak OIDC, SSO-Portal, Row-Level Security auf allen Tabellen. JWT-Tokens, httpOnly-Cookies. Audit-Protokoll für Admin-Aktionen.'
     },
     'platform.tech': { en: 'Tech Stack', de: 'Tech Stack' },
     'platform.services': { en: 'Services', de: 'Services' },
@@ -117,13 +117,13 @@
     'principles.title': { en: 'Principles', de: 'Prinzipien' },
     'principles.sovereignty': { en: 'Data Sovereignty', de: 'Datensouveränität' },
     'principles.sovereignty.desc': {
-      en: 'Full export, real deletion, audit trails. Your data never leaves your control. GDPR-compliant by design, not by afterthought.',
-      de: 'Vollständiger Export, echtes Löschen, Audit-Trails. Ihre Daten verlassen nie Ihre Kontrolle. DSGVO-konform by Design, nicht nachträglich.'
+      en: 'Full export, real deletion, audit trails. Your data stays under your control. Designed for GDPR-compliant operation from the start.',
+      de: 'Vollständiger Export, echtes Löschen, Audit-Trails. Ihre Daten bleiben unter Ihrer Kontrolle. Von Anfang an auf DSGVO-konformen Betrieb ausgelegt.'
     },
     'principles.cost': { en: 'Cost Transparency', de: 'Kostentransparenz' },
     'principles.cost.desc': {
-      en: 'Every token is accounted for. Pre-debit ensures you never exceed your budget. Exact cost attribution per operation.',
-      de: 'Jeder Token wird erfasst. Pre-Debit stellt sicher, dass Sie Ihr Budget nie überschreiten. Exakte Kostenzuordnung pro Operation.'
+      en: 'Every token is accounted for. Budget is reserved up front and limits are enforced technically. Exact cost attribution per operation.',
+      de: 'Jeder Token wird erfasst. Das Budget wird vorab reserviert, Grenzen werden technisch durchgesetzt. Exakte Kostenzuordnung pro Operation.'
     },
     'principles.vendor': { en: 'Vendor Independence', de: 'Herstellerunabhängigkeit' },
     'principles.vendor.desc': {
